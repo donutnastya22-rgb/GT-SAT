@@ -1,5 +1,5 @@
 // Service worker: офлайн-кэш. При обновлении приложения увеличьте VERSION.
-const VERSION = 'gt-sat-v1';
+const VERSION = 'gt-sat-v2';
 const CORE = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png',

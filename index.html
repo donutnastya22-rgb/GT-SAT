@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GOLDY TICKET SAT (GT SAT)</title>
+<meta name="theme-color" content="#38412a">
+<meta name="description" content="Тренажёр SAT Math: задачи, разборы и прогресс">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GT SAT">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Playfair+Display:wght@400;500&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -654,6 +663,11 @@ document.addEventListener('keydown',e=>{
   else if(!P.checked && BYID[P.queue[P.i]].type==='mcq' && /^[a-dA-D]$/.test(e.key)){ P.sel=e.key.toUpperCase(); render(); }
 });
 render();
+</script>
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{ navigator.serviceWorker.register('sw.js').catch(()=>{}); });
+}
 </script>
 </body>
 </html>
